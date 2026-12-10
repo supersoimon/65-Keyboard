@@ -1,0 +1,10 @@
+ITEM,QUANTITY,COST (USD),LINK,NOTES
+JLCPCB PCB & Assembly,1,$48.82,https://cart.jlcpcb.com/shopcart/cart,
+JLCPCB Shipping,1,$39.47,https://cart.jlcpcb.com/shopcart/cart,$$$$ (PCB not under 1.5kg)
+Keyswitches,,$20.82,https://www.amazon.ca/gp/product/B0FC69S878/ref=ewc_pr_img_3?smid=A31XCF3C216O31&psc=1,
+Keycaps,1,$0,n/a,Have them at home
+Stabilizers (PCB mount),,$12.01,https://www.amazon.ca/gp/product/B0CNYV2WQK/ref=ewc_pr_img_1?smid=A3N5JDIKTQM3AX&psc=1,
+Raspberry Pi Pico,1,$11.77,https://www.amazon.ca/gp/product/B0B5H17CMK/ref=ewc_pr_img_2?smid=A32EQF38HXAF7A&psc=1,
+JLCPCB Coupon $10,1,-$10,n/a,JLCPCB New Customer Coupon
+,,,,
+,TOTAL COST:,$122.89,,
