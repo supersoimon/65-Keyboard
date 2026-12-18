@@ -9,7 +9,7 @@ total_time: "18h 30m"
 # December 8, 2026: Routed PCB and Designed Schematic
 
 FIRST JOURNAL!!!
-I routed the PCB and designed the schematic, this time choosing to incorporate SK6812MINI-E leds to have backlight lighting. It was pretty simple, I designed a keyboard like this before, but the added leds made the routing slightly more difficult, and a lot more time-consuming. I accidentally mounted the leds on the wrong side first, as I didn't realize that there was a hole they projected from.
+I routed the PCB and designed the schematic, this time choosing to incorporate SK6812MINI-E leds to have backlight lighting. It was pretty simple, I designed a keyboard like this before, but the added leds made the routing slightly more difficult, and a lot more time-consuming - it took like 8 hours to get them all in :(. I accidentally mounted the leds on the wrong side first, as I didn't realize that there was a hole they projected from.
 ![](https://fabricate.hackclub-assets.com/22759896d0b076d433abc8b64acf2df4ee0afc5baeab74158833c1b78a8f95ee/image-png/Screenshot%202026-12-08%20205544.png)
 ![](https://fabricate.hackclub-assets.com/6cc0f473cf4d3c804c5201b56f12205df28589b5e1d7badc19af38a560a5f088/image-png/Screenshot%202026-12-08%20205549.png)
 
