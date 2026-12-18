@@ -7,6 +7,7 @@ total_time: "18h 30m"
 ---
 
 # December 8, 2026: Routed PCB and Designed Schematic
+<!-- fabricate:entry 5524 -->
 
 FIRST JOURNAL!!!
 I routed the PCB and designed the schematic, this time choosing to incorporate SK6812MINI-E leds to have backlight lighting. It was pretty simple, I designed a keyboard like this before, but the added leds made the routing slightly more difficult, and a lot more time-consuming - it took like 8 hours to get them all in :(. I accidentally mounted the leds on the wrong side first, as I didn't realize that there was a hole they projected from.
@@ -16,6 +17,7 @@ I routed the PCB and designed the schematic, this time choosing to incorporate S
 **Total time spent: 12h 30m**
 
 # December 10, 2026: Finished FIRMWARE!!
+<!-- fabricate:entry 5755 -->
 
 Finished FIRMWARE!!!
 Pretty simple journal, just finished the firmware for my 65% keyboard, which is in the github as a .uf2 file. It controls the LEDs, and all 68 keys. 
@@ -23,7 +25,8 @@ Pretty simple journal, just finished the firmware for my 65% keyboard, which is 
 
 **Total time spent: 4h**
 
-# December 10, 2026: CADDED KEYBOARD SHELL
+# December 10, 2026 (entry 2): CADDED KEYBOARD SHELL
+<!-- fabricate:entry 5773 -->
 
 Finished Keyboard CAD!!
 Finished the Keyboard cad design, with two shells (top and bottom). It's held together by 4 screws on each corner, making it sturdy.
