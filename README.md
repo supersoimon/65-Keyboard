@@ -20,4 +20,7 @@ Pretty simple PCB, 65% Keyboard's PCB has got a couple of parts to it - a Raspbe
 Pretty simple firmware too, used QMK (had prior experience). Haven't coded the function of the function keys (f1, f2, etc) when not in function mode, haven't decided what I want them to do.
 <img width="566" height="388" alt="Screenshot 2026-12-10 100410" src="https://github.com/user-attachments/assets/e30124a6-6eba-4881-9c30-37a8c88d1df0" />
 
+# HOW TO ASSEMBLE
+Using a Micro-USD cable, plug into the Raspberry Pi Pico and upload the .uf2 firmware.
+Once you've got both sides of the case printed and the firmware on, screw the PCB into the bottom section of the case with 4 M3 screws, making sure they don't protrude from the bottom. Then, attach the top section of the case with 4 M3 screws, into the screw holes in the bottom case of the PCB. Lastly, add keycaps and use it!
 
