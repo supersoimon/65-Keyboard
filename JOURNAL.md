@@ -3,7 +3,7 @@ title: "65% Keyboard"
 github: ""
 description: "A RGB 65% Keyboard, custom designed with cool stuff!"
 created_at: "2026-12-07"
-total_time: "18h 30m"
+total_time: "20h 30m"
 ---
 
 # December 8, 2026: Routed PCB and Designed Schematic
@@ -31,5 +31,18 @@ Pretty simple journal, just finished the firmware for my 65% keyboard, which is 
 Finished Keyboard CAD!!
 Finished the Keyboard cad design, with two shells (top and bottom). It's held together by 4 screws on each corner, making it sturdy.
 ![](https://fabricate.hackclub-assets.com/8ceb43cbbcdc9c5691764966e3a18cde0ad7fe36b545027eab78e123c51be977/image-png/image.png)
+
+**Total time spent: 2h**
+
+# December 19, 2026: Fixed Submission Errors
+<!-- fabricate:entry 6949 -->
+
+Fixed submission errors, including:
+- Added a photo of the schematic in the README
+- Added NC flags to schematic, also split up schematic images for better quality
+- Added fillets to PCB case
+- Added BOM quantities for stabilizers and keycaps
+- Added assembly instructions in README
+![](https://fabricate.hackclub-assets.com/d7d89a38609f6e027c275f4dbad0aa761e42b629b76d62f928cf2d33bd71652f/image-png/image.png)
 
 **Total time spent: 2h**
